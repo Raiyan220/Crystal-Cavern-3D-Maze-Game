@@ -32,7 +32,7 @@ python crystal_cavern.py
 | First-Person 3D Maze & Live Minimap (`M`) | X-Ray Vision Mode (`X`) |
 | :---: | :---: |
 | ![Crystal Cavern 3D Maze](./screenshots/gameplay_maze.png) | ![Crystal Cavern X-Ray Vision](./screenshots/gameplay_xray.png) |
-| **Crystal Diamond Pickup** | **Spike Hazard & Red Damage Flash** |
+| **Crystal Diamond Pickup** | **Spike Hazard Floor Trap** |
 | ![Crystal Diamond](./screenshots/gameplay_diamond.png) | ![Spike Hazard Damage](./screenshots/gameplay_hazard_damage.png) |
 | **Hero Mode (`H`) & Exit Gate Unlocked** | **Victory Screen (`YOU WIN!`)** |
 | ![Hero Mode and Unlocked Exit](./screenshots/gameplay_hero_exit.png) | ![Victory Screen](./screenshots/gameplay_win.png) |
